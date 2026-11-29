@@ -1,10 +1,12 @@
 {
-  "name": "Windows 12",
-  "short_name": "Windows 12",
+  "name": "ABN OS",
+  "short_name": "ABN OS",
+  "description": "Système d'exploitation web de l'Association Banque du Numérique",
   "display": "standalone",
-  "start_url": "/win12/boot.html",
-  "prefer_related_applications": true,
-  "background_color": "#000",
+  "start_url": "/desktop.html",
+  "prefer_related_applications": false,
+  "background_color": "#0a1628",
+  "theme_color": "#1e90ff",
   "icons": [
     {
       "src": "logo.png",
